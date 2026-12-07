@@ -2,6 +2,13 @@
 
 Versions follow [Semantic Versioning](https://semver.org/). Patch releases (x.y.Z) are fixes and maintenance only.
 
+## [2.1.7] - 2026-12-07
+
+Maintenance only. No upgrade steps.
+
+### Changed
+- Dependency update.
+
 ## [2.1.6] - 2026-11-23
 
 Fixes only. No upgrade steps.
